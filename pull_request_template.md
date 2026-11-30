@@ -7,6 +7,8 @@ den angegebenen Platzhalter eintragen ("none"). Repos dürfen eigene Abschnitte 
 (z. B. "## Tasks"), aber keine dieser Abschnitte weglassen.
 PR zuerst als Draft öffnen, nach dem KI-Review auf "Ready for review" setzen.
 Hinweise in diesen Kommentaren erscheinen nicht im fertigen PR.
+Sprache: Überschriften, Feldnamen, Tabellenzeilen und vorbelegte Werte bleiben englisch (sie werden ausgelesen).
+Freitext in der Sprache des Repos: im Projekt-Framework Deutsch, sofern das Projekt nichts anderes festlegt.
 -->
 
 ## Summary
@@ -67,9 +69,9 @@ Worth a closer look:
 <!-- Was bereits geprüft ist, je Punkt mit Ergebnis und Link zum Nachweis, damit der Reviewer es nicht wiederholt.
      Ein Haken nur für das, was am aktuellen Stand (PR-Head) tatsächlich passiert ist.
      Bei Prio 3/4 genügt die Angabe, dass die Tests durchgeführt wurden. -->
-- [ ] Build und automatisierte Tests: <!-- Befehl und Ergebnis, z. B. 45/45 -->
-- [ ] Deployment in Test- bzw. Review-Umgebung: <!-- Umgebung, Commit, Link zum Lauf -->
-- [ ] Akzeptanzkriterien: <!-- n/n, Status je Kriterium -->
+- [ ] Build and automated tests: <!-- Befehl und Ergebnis, z. B. 45/45 -->
+- [ ] Deployed to test/review environment: <!-- Umgebung, Commit, Link zum Lauf -->
+- [ ] Acceptance criteria: <!-- n/n, Status je Kriterium -->
 
 ## Not covered
 
