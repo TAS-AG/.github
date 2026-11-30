@@ -1,5 +1,6 @@
 <!--
 PR-Vorlage der TAS-AG. Titel: {type}: {Beschreibung}, z. B. "fix: Rundung in der Bonusberechnung".
+Im Projekt-Framework folgt am Ende die Issue-Nummer (" #42"); liegt das Issue in einem anderen Repo, steht es nur unter "## Issue".
 Jeder PR enthält alle Abschnitte in dieser Reihenfolge. Die Überschriften sind englisch und werden von
 Werkzeugen und Prüfungen ausgelesen: nicht umbenennen, nicht löschen. Trifft ein Abschnitt nicht zu,
 den angegebenen Platzhalter eintragen ("none"). Repos dürfen eigene Abschnitte ergänzen
